@@ -138,4 +138,6 @@ python test_schedule.py
 
 ## Автор
 
+**Serhii Palamarchuk**
+
 Виконано як домашнє завдання для курсу GoIT "Дизайн та аналіз алгоритмів"
